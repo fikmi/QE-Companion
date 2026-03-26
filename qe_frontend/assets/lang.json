@@ -1,0 +1,24 @@
+{
+  "fr": {
+    "tab_strat": "STRATÉGIE",
+    "tab_dora": "PERFORMANCE DORA",
+    "help_title": "📘 Guide Méthodologique QE",
+    "help_sections": {
+      "strat": "--- STRATÉGIE & RISQUE ---\n• Risk Score : Calculé sur 20. Plus il est élevé, plus le risque de régression en prod est fort.\n• Pyramide : Ratio idéal (60% Unit, 30% API, 10% UI) pour optimiser les coûts de maintenance.",
+      "dora": "--- MÉTRIQUES DORA ---\n• Frequency : Nombre de déploiements réussis.\n• CFR (Change Failure Rate) : % de mises en prod causant un incident. Cible < 15%.\n• MTTR : Temps moyen de réparation suite à un crash.",
+      "tools": "--- SUPPORT ---\n• Export : Génère un rapport CSV pour les audits.\n• Import : Restaure une sauvegarde JSON des résultats de tests."
+    },
+    "btn_close": "COMPRIS"
+  },
+  "en": {
+    "tab_strat": "STRATEGY",
+    "tab_dora": "DORA PERFORMANCE",
+    "help_title": "📘 QE Methodology Guide",
+    "help_sections": {
+      "strat": "--- STRATEGY & RISK ---\n• Risk Score : Scaled to 20. Higher means higher regression risk in prod.\n• Pyramid : Ideal ratio (60% Unit, 30% API, 10% UI) to optimize maintenance costs.",
+      "dora": "--- DORA METRICS ---\n• Frequency : Number of successful deployments.\n• CFR (Change Failure Rate) : % of deploys causing an incident. Target < 15%.\n• MTTR : Mean time to recover after a crash.",
+      "tools": "--- SUPPORT ---\n• Export : Generates a CSV report for audits.\n• Import : Restore a JSON backup of test results."
+    },
+    "btn_close": "GOT IT"
+  }
+}

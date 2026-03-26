@@ -1,0 +1,68 @@
+[
+  {
+    "category": "Stratégie Qualité",
+    "title": "Shift-Left Testing",
+    "content": "Pratique consistant à intégrer les tests le plus tôt possible dans le cycle de développement (dès la phase de design). Objectif : identifier les défauts quand ils coûtent 10x moins cher à corriger.",
+    "icon": "lightbulb"
+  },
+  {
+    "category": "Stratégie de Test",
+    "title": "Analyse de Risques (RBT)",
+    "content": "Le Risk-Based Testing permet d'orienter l'effort de test sur les fonctionnalités les plus critiques (Probabilité d'échec x Impact business). Si le temps manque, on teste en priorité le risque élevé.",
+    "icon": "verified_user"
+  },
+  {
+    "category": "Niveaux de Test",
+    "title": "La Pyramide de Mike Cohn",
+    "content": "Modèle préconisant une base large de tests Unitaires (rapides/peu chers), une couche intermédiaire de tests d'Intégration/API, et une pointe fine de tests UI (lents/fragiles).",
+    "icon": "architecture"
+  },
+  {
+    "category": "Types de Test",
+    "title": "Tests de Régression",
+    "content": "Vérification qu'une modification ou une correction d'anomalie n'a pas altéré les fonctionnalités existantes. C'est le candidat idéal pour l'automatisation.",
+    "icon": "speed"
+  },
+  {
+    "category": "Automatisation",
+    "title": "Le 'Test Automation Pyramid'",
+    "content": "L'automatisation ne doit pas reproduire les tests manuels. Elle doit se concentrer sur les tests de non-régression répétitifs et les tests de performance pour libérer du temps pour les tests exploratoires.",
+    "icon": "speed"
+  },
+  {
+    "category": "Métriques",
+    "title": "DORA Metrics",
+    "content": "4 indicateurs clés pour mesurer la performance : Deployment Frequency (vitesse), Lead Time for Changes (agilité), Change Failure Rate (qualité) et Time to Restore Service (résilience).",
+    "icon": "speed"
+  },
+  {
+    "category": "DevOps & Ops",
+    "title": "Observabilité (o11y)",
+    "content": "Capacité à comprendre l'état interne d'un système à partir de ses données externes (Logs, Metrics, Traces). Crucial pour le 'Testing in Production' et le debug rapide.",
+    "icon": "lightbulb"
+  },
+  {
+    "category": "Release Management",
+    "title": "Feature Flags (Toggles)",
+    "content": "Technique permettant d'activer ou désactiver une fonctionnalité à la volée sans redéployer le code. Permet des 'Canary Releases' et réduit le risque lié aux mises en production.",
+    "icon": "verified_user"
+  },
+  {
+    "category": "Analyse",
+    "title": "Analyse d'Impact",
+    "content": "Évaluation technique visant à identifier les composants logiciels impactés par un changement de code. Permet de définir un périmètre de test de non-régression ciblé au lieu de tout re-tester.",
+    "icon": "architecture"
+  },
+  {
+    "category": "Maturité",
+    "title": "TMMi (Test Maturity Model)",
+    "content": "Modèle de référence pour l'évaluation et l'amélioration des processus de test. Il aide les organisations à passer d'un mode 'réactif' (L1) à un mode 'optimisé' (L5).",
+    "icon": "verified_user"
+  },
+  {
+    "category": "Types de Test",
+    "title": "Tests de Performance",
+    "content": "Inclut les tests de Charge (comportement attendu), de Stress (limite de rupture) et d'Endurance (fuites mémoires sur la durée).",
+    "icon": "speed"
+  }
+]

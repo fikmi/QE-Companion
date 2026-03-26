@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Que signifie le 'CFR' dans les métriques DORA ?",
+    "options": ["Code Fix Rate", "Change Failure Rate", "Continuous Flow Rate", "Central Fail Register"],
+    "answer": 1
+  },
+  {
+    "question": "Dans la pyramide des tests, quelle couche doit être la plus fournie ?",
+    "options": ["Tests UI", "Tests d'Intégration", "Tests Unitaires", "Tests E2E"],
+    "answer": 2
+  },
+  {
+    "question": "À quel niveau du TMMi la 'Politique de test' est-elle introduite ?",
+    "options": ["Niveau 1", "Niveau 2", "Niveau 3", "Niveau 5"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Shift-Left' consiste à tester...",
+    "options": ["Le plus tard possible", "Uniquement en prod", "Le plus tôt possible", "Sur la gauche de l'écran"],
+    "answer": 2
+  },
+  {
+    "question": "Un 'Feature Flag' sert principalement à...",
+    "options": ["Décorer le code", "Activer/Désactiver une feature sans redéployer", "Accélérer la base de données", "Supprimer les bugs"],
+    "answer": 1
+  }
+]
