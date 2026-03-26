@@ -7,10 +7,15 @@ class ApiService {
   final String baseUrl = "http://127.0.0.1:8000/api";
 
   // --- AUTHENTIFICATION ---
-  Future<Map?> loginRequest(String email) async {
-    final res = await http.post(Uri.parse('$baseUrl/auth/request-otp'), 
-        headers: {"Content-Type": "application/json"}, 
-        body: jsonEncode({"identifier": email}));
+  Future<Map?> loginRequest(String email, String userId) async {
+    final res = await http.post(
+      Uri.parse('$baseUrl/auth/request-otp'), 
+      headers: {"Content-Type": "application/json"}, 
+      body: jsonEncode({
+        "identifier": email, // gardé pour la compatibilité backend
+        "user_id": userId    // nouvel identifiant transmis
+      })
+    );
     return res.statusCode == 200 ? jsonDecode(res.body) : null;
   }
 

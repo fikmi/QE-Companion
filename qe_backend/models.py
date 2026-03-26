@@ -11,12 +11,13 @@ user_projects = Table('user_projects', Base.metadata,
 
 class User(Base):
     __tablename__ = "users"
-    id = Column(Integer, primary_key=True)
-    email = Column(String, unique=True)
+
+    id = Column(Integer, primary_key=True, index=True)
+    email = Column(String, unique=True, index=True)
+    user_id = Column(String, unique=True, index=True)  # <-- AJOUT : Matricule/Identifiant QE
     full_name = Column(String)
-    role = Column(String, default="QE Engineer")
+    role = Column(String, default="Quality Engineer")
     otp_code = Column(String, nullable=True)
-    projects = relationship("Project", secondary=user_projects)
 
 class Project(Base):
     __tablename__ = "projects"

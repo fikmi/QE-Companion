@@ -1,22 +1,63 @@
 import 'package:flutter/material.dart';
 import 'login_view.dart';
-import 'project_view.dart';
 import 'dashboard_view.dart';
 
-void main() => runApp(const MaterialApp(home: AppOrchestrator(), debugShowCheckedModeBanner: false));
-
-class AppOrchestrator extends StatefulWidget {
-  const AppOrchestrator({super.key});
-  @override State<AppOrchestrator> createState() => _AppOrchestratorState();
+void main() {
+  runApp(const QeCompanionApp());
 }
 
-class _AppOrchestratorState extends State<AppOrchestrator> {
-  Map? _user; Map? _project;
+class QeCompanionApp extends StatelessWidget {
+  const QeCompanionApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    if (_user == null) return LoginView(onLogin: (u) => setState(() => _user = u));
-    if (_project == null) return ProjectView(onSelect: (p) => setState(() => _project = p));
-    return DashboardView(user: _user!, project: _project!, onLogout: () => setState(() { _user = null; _project = null; }));
+    return MaterialApp(
+      title: 'QE Companion',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        useMaterial3: true,
+        colorSchemeSeed: Colors.indigo,
+        brightness: Brightness.light,
+      ),
+      // On démarre directement sur l'orchestrateur
+      home: const AppOrchestrator(),
+    );
+  }
+}
+
+class AppOrchestrator extends StatefulWidget {
+  const AppOrchestrator({super.key});
+
+  @override
+  State<AppOrchestrator> createState() => _AppOrchestratorState();
+}
+
+class _AppOrchestratorState extends State<AppOrchestrator> {
+  // Stockage de l'utilisateur connecté
+  Map? _currentUser;
+
+  // Projet par défaut (Puisque nous avons supprimé ProjectView)
+  final Map _defaultProject = {
+    "id": 1,
+    "name": "QE Command Center - Global"
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    // 1. Si l'utilisateur n'est pas connecté -> Page de Login
+    if (_currentUser == null) {
+      return const LoginView(); 
+      // Note : Dans ta LoginView consolidée, le Navigator.pushReplacement 
+      // gérera le passage au Dashboard. Mais pour une persistence simple :
+    }
+
+    // 2. Si connecté -> Dashboard direct
+    return DashboardView(
+      user: _currentUser!,
+      project: _defaultProject,
+      onLogout: () {
+        setState(() => _currentUser = null);
+      },
+    );
   }
 }

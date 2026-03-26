@@ -1,27 +1,502 @@
 [
   {
-    "question": "Que signifie le 'CFR' dans les métriques DORA ?",
-    "options": ["Code Fix Rate", "Change Failure Rate", "Continuous Flow Rate", "Central Fail Register"],
+    "question": "Quel est l'objectif principal du 'Shift-Left' ?",
+    "options": ["Tester en production", "Tester plus tôt dans le cycle", "Supprimer les tests manuels", "Augmenter le nombre de développeurs"],
     "answer": 1
   },
   {
-    "question": "Dans la pyramide des tests, quelle couche doit être la plus fournie ?",
-    "options": ["Tests UI", "Tests d'Intégration", "Tests Unitaires", "Tests E2E"],
+    "question": "Dans les métriques DORA, que mesure le 'Lead Time for Changes' ?",
+    "options": ["Le temps de trajet du dev", "Le délai entre le commit et le déploiement en prod", "Le temps de correction d'un bug", "La durée d'un sprint"],
+    "answer": 1
+  },
+  {
+    "question": "Quelle est la base de la pyramide des tests de Mike Cohn ?",
+    "options": ["Tests UI", "Tests d'Intégration", "Tests Unitaires", "Tests de Performance"],
     "answer": 2
   },
   {
-    "question": "À quel niveau du TMMi la 'Politique de test' est-elle introduite ?",
+    "question": "Que signifie l'acronyme TMMi ?",
+    "options": ["Test Management Modern info", "Test Maturity Model integration", "Total Monitoring Metric interface", "Technical Manual Management index"],
+    "answer": 1
+  },
+  {
+    "question": "L'observabilité repose sur trois piliers : Logs, Metrics et...",
+    "options": ["Code", "Traces", "Bugs", "Users"],
+    "answer": 1
+  },
+  {
+    "question": "Un test de 'Fumée' (Smoke Test) sert à...",
+    "options": ["Vérifier la stabilité critique d'une version", "Tester la montée en charge", "Vérifier le design CSS", "Mesurer la pollution du serveur"],
+    "answer": 0
+  },
+  {
+    "question": "Le 'Mutation Testing' permet de mesurer...",
+    "options": ["La vitesse du code", "La mutation des virus informatiques", "L'efficacité/pertinence des tests unitaires", "Le nombre de commits par jour"],
+    "answer": 2
+  },
+  {
+    "question": "Qu'est-ce qu'une 'Canary Release' ?",
+    "options": ["Un déploiement pour tous les utilisateurs", "Un déploiement progressif à un petit groupe", "Une version beta sur mobile uniquement", "Une suppression de code mort"],
+    "answer": 1
+  },
+  {
+    "question": "En agilité, qui est responsable de la qualité ?",
+    "options": ["Uniquement le testeur", "Le manager", "Toute l'équipe Scrum", "Le Product Owner"],
+    "answer": 2
+  },
+  {
+    "question": "Que mesure le 'Change Failure Rate' (CFR) ?",
+    "options": ["Le pourcentage de déploiements causant un incident", "Le nombre de lignes de code échouées", "La vitesse de changement du code", "Le taux de rotation des effectifs"],
+    "answer": 0
+  },
+  {
+    "question": "L'analyse de risque en test (RBT) calcule le risque par...",
+    "options": ["Temps x Argent", "Probabilité x Impact", "Complexité x Lignes de code", "Nombre de développeurs x Bugs"],
+    "answer": 1
+  },
+  {
+    "question": "Quel outil est souvent utilisé pour l'automatisation E2E web ?",
+    "options": ["Photoshop", "Playwright", "Excel", "Postman"],
+    "answer": 1
+  },
+  {
+    "question": "Le BDD (Behavior Driven Development) utilise quelle syntaxe ?",
+    "options": ["If / Else / Finally", "Given / When / Then", "Start / Process / Stop", "Input / Output / Save"],
+    "answer": 1
+  },
+  {
+    "question": "Quel niveau TMMi correspond au niveau 'Défini' ?",
     "options": ["Niveau 1", "Niveau 2", "Niveau 3", "Niveau 5"],
-    "answer": 1
-  },
-  {
-    "question": "Le 'Shift-Left' consiste à tester...",
-    "options": ["Le plus tard possible", "Uniquement en prod", "Le plus tôt possible", "Sur la gauche de l'écran"],
     "answer": 2
   },
   {
-    "question": "Un 'Feature Flag' sert principalement à...",
-    "options": ["Décorer le code", "Activer/Désactiver une feature sans redéployer", "Accélérer la base de données", "Supprimer les bugs"],
+    "question": "Que signifie 'Mock' dans un test unitaire ?",
+    "options": ["Se moquer du code", "Simuler un composant externe", "Supprimer une fonction", "Tester en réel"],
     "answer": 1
+  },
+  {
+    "question": "Le test de 'Régression' vérifie que...",
+    "options": ["Le code est plus rapide", "Les anciennes fonctions marchent toujours", "Le design est beau", "La base de données est vide"],
+    "answer": 1
+  },
+  {
+    "question": "Quel est l'avantage principal des Feature Flags ?",
+    "options": ["Colorer le code", "Désactiver une fonction sans redéployer", "Augmenter la RAM", "Supprimer Git"],
+    "answer": 1
+  },
+  {
+    "question": "La 'Dette Technique' est...",
+    "options": ["L'argent dû au fournisseur", "Un code sous-optimal qui ralentit le futur", "Un bug bloquant", "Une amende de sécurité"],
+    "answer": 1
+  },
+  {
+    "question": "Un test 'Flaky' est un test qui...",
+    "options": ["Échoue toujours", "Réussit toujours", "Échoue ou réussit de façon aléatoire", "Est écrit en Python"],
+    "answer": 2
+  },
+  {
+    "question": "Le 'Chaos Engineering' consiste à...",
+    "options": ["Casser le code volontairement en prod", "Ne pas tester", "Crier sur les développeurs", "Coder sans planning"],
+    "answer": 0
+  },
+  {
+    "question": "Qu'est-ce que le 'Sanity Testing' ?",
+    "options": ["Vérifier la santé mentale du testeur", "Un sous-ensemble de tests de régression ciblés", "Un test de performance extrème", "Un test d'utilisabilité"],
+    "answer": 1
+  },
+  {
+    "question": "Dans le modèle DORA, le 'MTTR' signifie...",
+    "options": ["Mean Time To Recover", "Maximum Time To Repair", "Minimal Test Task rate", "Module Time To Release"],
+    "answer": 0
+  },
+  {
+    "question": "Un test 'Boite Noire' (Black Box) ignore...",
+    "options": ["L'interface utilisateur", "La structure interne du code", "Les exigences business", "Les données de test"],
+    "answer": 1
+  },
+  {
+    "question": "Le principe de Pareto appliqué au test dit que...",
+    "options": ["100% des bugs sont en prod", "80% des bugs viennent de 20% des modules", "Tout le monde doit tester", "Le test est impossible"],
+    "answer": 1
+  },
+  {
+    "question": "L'intégration continue (CI) sert à...",
+    "options": ["Fusionner le code fréquemment", "Déployer une fois par an", "Écrire la documentation", "Acheter des serveurs"],
+    "answer": 0
+  },
+  {
+    "question": "Quel test mesure la capacité du système sous un stress extrême ?",
+    "options": ["Load Test", "Stress Test", "Unit Test", "A/B Test"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Pair Testing' implique...",
+    "options": ["Deux testeurs travaillant ensemble", "Un testeur et un développeur", "Tester deux fois la même chose", "Utiliser deux ordinateurs"],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'STLC' ?",
+    "options": ["Software Testing Life Cycle", "Standard Test Logic Code", "System Technical List Check", "Simple Tool Low Cost"],
+    "answer": 0
+  },
+  {
+    "question": "Un test d'accessibilité vérifie...",
+    "options": ["Le temps de réponse", "L'usage pour les personnes handicapées", "Le mot de passe admin", "Le débit internet"],
+    "answer": 1
+  },
+  {
+    "question": "Le TDD (Test Driven Development) préconise d'écrire le test...",
+    "options": ["Après le code", "Pendant le code", "Avant le code", "Jamais"],
+    "answer": 2
+  },
+  {
+    "question": "Quel protocole est principalement utilisé pour tester des API REST ?",
+    "options": ["SMTP", "HTTP/HTTPS", "FTP", "SSH"],
+    "answer": 1
+  },
+  {
+    "question": "En automatisation, que signifie l'approche 'Data-Driven' ?",
+    "options": ["Coder avec beaucoup de données", "Séparer le script de test des données d'entrée", "Stocker le code en base de données", "Utiliser Excel comme IDE"],
+    "answer": 1
+  },
+  {
+    "question": "Quel outil est une référence pour le test de charge (Load Testing) ?",
+    "options": ["JMeter", "Selenium", "ESLint", "Prettier"],
+    "answer": 0
+  },
+  {
+    "question": "Qu'est-ce qu'un test de 'Vérification de Build' (BVT) ?",
+    "options": ["Un test de performance", "Un Smoke Test exécuté après chaque build", "Une vérification du prix du serveur", "Un test de sécurité"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Locus of Control' en test de sécurité concerne...",
+    "options": ["Le contrôle des accès", "La gestion des bugs", "Le matériel", "La météo"],
+    "answer": 0
+  },
+  {
+    "question": "Que mesure l'outil SonarQube ?",
+    "options": ["La vitesse du réseau", "La qualité et la sécurité du code source", "Le nombre d'utilisateurs", "La température CPU"],
+    "answer": 1
+  },
+  {
+    "question": "En test Mobile, qu'est-ce que la 'Fragmentation' ?",
+    "options": ["Casser son téléphone", "La diversité des versions d'OS et de tailles d'écran", "Un bug mémoire", "Le découpage du code"],
+    "answer": 1
+  },
+  {
+    "question": "Quel est le rôle d'un 'Proxy' comme Charles Proxy ou Fiddler ?",
+    "options": ["Accélérer internet", "Intercepter et analyser le trafic réseau", "Écrire du code", "Générer des mots de passe"],
+    "answer": 1
+  },
+  {
+    "question": "La méthode '5 Pourquoi' (5 Whys) sert à...",
+    "options": ["Poser des questions inutiles", "Trouver la cause racine d'un problème", "Recruter des testeurs", "Planifier un sprint"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'Flaky Test' ?",
+    "options": ["Un test très rapide", "Un test dont le résultat est instable sans changement de code", "Un test écrit en Java", "Un test de performance"],
+    "answer": 1
+  },
+  {
+    "question": "Qu'est-ce que l'ISTQB ?",
+    "options": ["Un outil de test", "Une certification internationale pour les testeurs", "Un langage de programmation", "Un framework d'automatisation"],
+    "answer": 1
+  },
+  {
+    "question": "Quel est l'avantage du format JSON pour les API ?",
+    "options": ["Il est lourd", "Il est lisible par l'homme et facile à parser", "Il ne supporte pas les nombres", "Il est crypté par défaut"],
+    "answer": 1
+  },
+  {
+    "question": "Le test d'utilisabilité (UX Testing) se concentre sur...",
+    "options": ["La base de données", "La facilité de prise en main par l'utilisateur", "Le temps de réponse serveur", "La sécurité"],
+    "answer": 1
+  },
+  {
+    "question": "Que mesure la 'Couverture de branches' (Branch Coverage) ?",
+    "options": ["Le nombre de branches Git", "Le pourcentage de chemins logiques (if/else) testés", "La taille du code", "Le nombre de commits"],
+    "answer": 1
+  },
+  {
+    "question": "Quelle est la différence entre Erreur, Défaut et Échec ?",
+    "options": ["C'est la même chose", "Erreur humaine -> Défaut dans le code -> Échec du système", "Échec -> Erreur -> Défaut", "Défaut -> Échec -> Erreur"],
+    "answer": 1
+  },
+  {
+    "question": "Qu'est-ce qu'un 'Test Oracle' ?",
+    "options": ["Une base de données", "Un mécanisme pour vérifier si le résultat d'un test est correct", "Un testeur senior", "Un test de voyance"],
+    "answer": 1
+  },
+  {
+    "question": "En automatisation, que signifie 'Headless Browser' ?",
+    "options": ["Un navigateur sans icône", "Un navigateur sans interface graphique", "Un navigateur cassé", "Un navigateur très lent"],
+    "answer": 1
+  },
+  {
+    "question": "Le test 'A/B' consiste à...",
+    "options": ["Tester deux versions d'une page pour voir laquelle performe le mieux", "Tester les lettres A et B", "Faire deux tests identiques", "Supprimer la version B"],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le but des tests de Robustesse ?",
+    "options": ["Tester le système avec des entrées invalides ou imprévues", "Vérifier si le code est beau", "Tester uniquement les cas passants", "Mesurer la taille des icônes"],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'SLA' (Service Level Agreement) ?",
+    "options": ["Un contrat de niveau de service (ex: 99.9% de disponibilité)", "Une règle de codage", "Un type de bug", "Un outil de test"],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le principe de 'Clean Code' ?",
+    "options": ["Supprimer tous les fichiers", "Écrire du code lisible et maintenable", "Ne pas mettre de commentaires", "Coder très vite"],
+    "answer": 1
+  },
+  {
+    "question": "En Agile, qu'est-ce qu'une 'User Story' ?",
+    "options": ["L'histoire de la vie de l'utilisateur", "Une description simple d'un besoin utilisateur", "Un rapport de bug", "Une ligne de code"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Pair Programming' aide la qualité car...",
+    "options": ["On code deux fois plus vite", "Le code est revu en temps réel par un pair", "On utilise deux claviers", "On économise des chaises"],
+    "answer": 1
+  },
+  {
+    "question": "Que teste-t-on avec SQL Injection ?",
+    "options": ["La rapidité de la base", "Une vulnérabilité permettant de manipuler la base de données", "Le design des tables", "Le nombre de colonnes"],
+    "answer": 1
+  },
+  {
+    "question": "Quel est le rôle d'un fichier .env ?",
+    "options": ["Définir l'environnement graphique", "Stocker des variables de configuration sensibles", "Écrire du texte", "Lancer Windows"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'Idempotence' pour une API ?",
+    "options": ["L'API change à chaque appel", "Appeler l'API plusieurs fois a le même effet qu'un seul appel", "L'API est très lente", "L'API est gratuite"],
+    "answer": 1
+  },
+  {
+    "question": "Le test de 'Volume' consiste à...",
+    "options": ["Augmenter le son du PC", "Tester le système avec une grande quantité de données", "Tester la taille du fichier exe", "Compter le nombre de fichiers"],
+    "answer": 1
+  },
+  {
+    "question": "Qu'est-ce qu'un 'Exploratory Testing' ?",
+    "options": ["Un test sans plan pré-écrit basé sur l'expérience", "Un test dans l'espace", "Un test automatisé", "Une erreur de frappe"],
+    "answer": 0
+  },
+  {
+    "question": "L'outil 'Postman' est idéal pour...",
+    "options": ["Envoyer des lettres", "Tester et documenter des API", "Éditer des images", "Gérer des sprints"],
+    "answer": 1
+  },
+  {
+    "question": "Dans Git, 'Merge Conflict' arrive quand...",
+    "options": ["Deux personnes modifient la même ligne différemment", "On oublie son mot de passe", "Le serveur est éteint", "On supprime un fichier"],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'DRY' en programmation ?",
+    "options": ["Don't Repeat Yourself", "Do Repeat Yesterday", "Data Real Yield", "Debug Really Young"],
+    "answer": 0
+  },
+  {
+    "question": "Le test de 'Récupération' (Recovery Testing) vérifie...",
+    "options": ["Si on peut récupérer son mot de passe", "Comment le système réagit après un crash", "Si le testeur est malade", "Le backup des emails"],
+    "answer": 1
+  },
+  {
+    "question": "En QA, que signifie 'Severity' ?",
+    "options": ["L'impact technique du bug sur le système", "L'urgence de correction pour le business", "La méchanceté du testeur", "Le prix du bug"],
+    "answer": 0
+  },
+  {
+    "question": "Et que signifie 'Priority' ?",
+    "options": ["L'impact technique", "L'urgence de correction pour le business", "L'ordre alphabétique", "Le nom du développeur"],
+    "answer": 1
+  },
+  {
+    "question": "Un test 'End-to-End' (E2E) simule...",
+    "options": ["Un petit morceau de code", "Le parcours complet d'un utilisateur réel", "Le démarrage du PC", "La fin du contrat"],
+    "answer": 1
+  },
+  {
+    "question": "Le framework 'Cucumber' utilise quel langage ?",
+    "options": ["Gherkin", "Python", "C++", "HTML"],
+    "answer": 0
+  },
+  {
+    "question": "Quelle métrique mesure le temps pour réparer un incident ?",
+    "options": ["MTTR (Mean Time To Repair)", "CFR", "Velocity", "Cycle Time"],
+    "answer": 0
+  },
+  {
+    "question": "Le 'Negative Testing' sert à...",
+    "options": ["Vérifier que le système gère bien les cas d'erreurs", "Être pessimiste", "Ne pas faire de tests", "Trouver des points négatifs"],
+    "answer": 0
+  },
+  {
+    "question": "Qu'est-ce que 'Docker' apporte au QA ?",
+    "options": ["Des conteneurs pour des environnements de test isolés et reproductibles", "Une souris plus rapide", "Un éditeur de texte", "Un service de mail"],
+    "answer": 0
+  },
+  {
+    "question": "Le test de 'Compatibilité' vérifie...",
+    "options": ["Si le code est compatible avec le testeur", "Le fonctionnement sur différents navigateurs/OS", "Si le projet est rentable", "Le signe astrologique"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'KPI' ?",
+    "options": ["Key Performance Indicator", "Keep Project Integrated", "Key Person Involved", "Knowledge Process Index"],
+    "answer": 0
+  },
+  {
+    "question": "Un 'Stub' est...",
+    "options": ["Un objet simulé qui renvoie des données fixes", "Un bug difficile", "Un test fini", "Une marque de PC"],
+    "answer": 0
+  },
+  {
+    "question": "Le 'Risk Based Testing' priorise les tests selon...",
+    "options": ["Le hasard", "L'impact et la probabilité des risques", "La date de création", "La couleur du bouton"],
+    "answer": 1
+  },
+  {
+    "question": "L'accessibilité numérique suit souvent les normes...",
+    "options": ["WCAG", "ISO 9001", "FIFA", "HTTP"],
+    "answer": 0
+  },
+  {
+    "question": "Que signifie 'Defect Density' ?",
+    "options": ["Le poids du code", "Nombre de défauts par taille de module (ex: 1000 lignes)", "La lenteur du système", "L'épaisseur du manuel"],
+    "answer": 1
+  },
+  {
+    "question": "En Scrum, qui anime la 'Retrospective' ?",
+    "options": ["Le client", "Le Scrum Master", "Le stagiaire", "Le CEO"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Monkey Testing' consiste à...",
+    "options": ["Donner des bananes", "Entrer des données aléatoires de façon désordonnée", "Tester des applications pour animaux", "Ne rien faire"],
+    "answer": 1
+  },
+  {
+    "question": "Qu'est-ce que le 'Static Analysis' ?",
+    "options": ["Analyser le code sans l'exécuter", "Tester avec de l'électricité statique", "Un test qui ne bouge pas", "Une analyse de marché"],
+    "answer": 0
+  },
+  {
+    "question": "Le 'Code Coverage' à 100% garantit-il l'absence de bugs ?",
+    "options": ["Oui", "Non, cela indique juste que le code a été exécuté", "Seulement en Java", "Oui, si on utilise Selenium"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'PO' en Agilité ?",
+    "options": ["Product Owner", "Project Officer", "Process Optimizer", "Public Officer"],
+    "answer": 0
+  },
+  {
+    "question": "Quel est l'avantage du Cloud pour les tests ?",
+    "options": ["Il pleut moins", "Scalabilité et accès à des dizaines de devices distants", "C'est gratuit", "Pas besoin de code"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Lighthouse' de Chrome sert à tester...",
+    "options": ["La météo", "La performance, l'accessibilité et le SEO d'une page", "La luminosité", "Le wifi"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'CI/CD' ?",
+    "options": ["Continuous Integration / Continuous Deployment", "Code Improvement / Code Design", "Check Input / Check Data", "Control Interface / Control Device"],
+    "answer": 0
+  },
+  {
+    "question": "Un testeur 'Fullstack' intervient sur...",
+    "options": ["Uniquement le CSS", "Le Front-end, le Back-end et l'automatisation", "Uniquement la base de données", "Le café"],
+    "answer": 1
+  },
+  {
+    "question": "La 'Sanity' se fait généralement...",
+    "options": ["Après un bug fix pour vérifier si la correction marche", "Avant de commencer le projet", "Une fois par an", "En production uniquement"],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le format standard pour documenter une API ?",
+    "options": ["Swagger / OpenAPI", "Word", "Notepad", "Image JPG"],
+    "answer": 0
+  },
+  {
+    "question": "Le test de 'Charge' cherche à trouver...",
+    "options": ["Le point de rupture", "Le comportement sous un trafic attendu", "Les fautes d'orthographe", "Le prix de l'électricité"],
+    "answer": 1
+  },
+  {
+    "question": "En automatisation, un 'Selector' sert à...",
+    "options": ["Choisir son café", "Identifier un élément (bouton, champ) dans la page", "Supprimer un fichier", "Lancer un test"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'YAGNI' ?",
+    "options": ["You Ain't Gonna Need It", "Yesterday Always Goes Now Instead", "Yet Another Great New Idea", "Yield All Great Net Income"],
+    "answer": 0
+  },
+  {
+    "question": "Le 'Shift-Right' consiste à...",
+    "options": ["Tester en production (monitoring, A/B test)", "Déplacer les tests à gauche", "Supprimer les tests", "Coder à droite"],
+    "answer": 0
+  },
+  {
+    "question": "Quel est le code HTTP pour 'Not Found' ?",
+    "options": ["200", "500", "404", "302"],
+    "answer": 2
+  },
+  {
+    "question": "Et pour 'Internal Server Error' ?",
+    "options": ["404", "500", "201", "403"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Regression Testing' doit être...",
+    "options": ["Fait une seule fois", "Automatisé en priorité car répétitif", "Manuel uniquement", "Ignoré"],
+    "answer": 1
+  },
+  {
+    "question": "Qu'est-ce que le 'Bus Factor' en équipe ?",
+    "options": ["Le prix du ticket de bus", "Le nombre de personnes pouvant être 'écrasées par un bus' avant que le projet s'arrête", "La vitesse du bus", "Un outil de test"],
+    "answer": 1
+  },
+  {
+    "question": "Un 'Pipeline' de test est...",
+    "options": ["Un tuyau d'eau", "Une suite d'étapes automatisées (build, test, deploy)", "Un rapport de bug", "Un type de serveur"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Alpha Testing' est réalisé par...",
+    "options": ["Les clients finaux", "L'équipe interne de développement/QA", "Des robots", "Personne"],
+    "answer": 1
+  },
+  {
+    "question": "Le 'Beta Testing' est réalisé par...",
+    "options": ["Les développeurs", "Un groupe d'utilisateurs réels externes", "Le manager", "La sécurité"],
+    "answer": 1
+  },
+  {
+    "question": "Que signifie 'CRUD' ?",
+    "options": ["Create, Read, Update, Delete", "Code, Run, User, Debug", "Copy, Reset, Undo, Done", "Create, Reply, Undo, Disconnect"],
+    "answer": 0
+  },
+  {
+    "question": "Le 'Technical Debt' non gérée entraîne...",
+    "options": ["Une accélération du projet", "Une baisse de la qualité et un ralentissement futur", "Plus d'argent", "Moins de bugs"],
+    "answer": 1
+  },
+  {
+    "question": "Pour tester une interface mobile, on peut utiliser...",
+    "options": ["Appium", "Postman", "Wireshark", "Excel"],
+    "answer": 0
   }
 ]
